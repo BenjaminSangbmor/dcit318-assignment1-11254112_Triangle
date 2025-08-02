@@ -1,0 +1,14 @@
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\bin\Debug\net9.0\DCIT318_Assignment1.exe
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\bin\Debug\net9.0\DCIT318_Assignment1.deps.json
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\bin\Debug\net9.0\DCIT318_Assignment1.runtimeconfig.json
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\bin\Debug\net9.0\DCIT318_Assignment1.dll
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\bin\Debug\net9.0\DCIT318_Assignment1.pdb
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\obj\Debug\net9.0\DCIT318_Assignment1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\obj\Debug\net9.0\DCIT318_Assignment1.AssemblyInfoInputs.cache
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\obj\Debug\net9.0\DCIT318_Assignment1.AssemblyInfo.cs
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\obj\Debug\net9.0\DCIT318_Assignment1.csproj.CoreCompileInputs.cache
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\obj\Debug\net9.0\DCIT318_Assignment1.dll
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\obj\Debug\net9.0\refint\DCIT318_Assignment1.dll
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\obj\Debug\net9.0\DCIT318_Assignment1.pdb
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\obj\Debug\net9.0\DCIT318_Assignment1.genruntimeconfig.cache
+C:\Users\ZONGOMAN\Desktop\DCIT318_Assignment1\Triangle\obj\Debug\net9.0\ref\DCIT318_Assignment1.dll
